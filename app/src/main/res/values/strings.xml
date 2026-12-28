@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">ФорматПро</string>
+    <string name="app_tagline">Офлайн • Без рекламы • Бесплатно</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Конвертер</string>
+    <string name="nav_formats">Форматы</string>
+    <string name="nav_queue">Очередь</string>
+    <string name="nav_history">История</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_progress_name">Процесс конвертации</string>
+    <string name="notif_channel_progress_desc">Отображение текущего прогресса пакетной обработки в фоновом режиме</string>
+    <string name="notif_channel_done_name">Завершение конвертации</string>
+    <string name="notif_channel_done_desc">Уведомления о готовых файлах и ошибках обработки</string>
+    <string name="notif_converting_title">Конвертация файлов</string>
+    <string name="notif_converting_stop">Остановить</string>
+    <string name="notif_done_title">Конвертация завершена</string>
+    <string name="notif_done_with_errors_title">Конвертация завершена с ошибками</string>
+    <string name="notif_cancelled_title">Конвертация остановлена</string>
+
+    <!-- Common Actions -->
+    <string name="action_pick_files">Выбрать файлы</string>
+    <string name="action_start_batch">Запустить в фоне</string>
+    <string name="action_cancel">Остановить</string>
+    <string name="action_clear">Очистить</string>
+    <string name="action_retry">Повторить</string>
+    <string name="action_share">Поделиться</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_back">Назад</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_enable_notifications">Включить уведомления</string>
+    <string name="action_zip_all">Упаковать в ZIP</string>
+
+    <!-- Home -->
+    <string name="hero_title">Универсальный конвертер</string>
+    <string name="hero_subtitle">80 видов преобразования без интернета, очередей на серверах и рекламы</string>
+    <string name="section_categories">Категории форматов</string>
+    <string name="section_popular">Быстрый старт</string>
+    <string name="section_stats_converted">Обработано</string>
+    <string name="section_stats_formats">Форматов</string>
+    <string name="section_stats_saved">Сэкономлено</string>
+
+    <!-- Categories -->
+    <string name="cat_images">Изображения</string>
+    <string name="cat_audio">Аудио</string>
+    <string name="cat_video">Видео</string>
+    <string name="cat_documents">Документы</string>
+    <string name="cat_data">Данные и код</string>
+    <string name="cat_archives">Архивы</string>
+
+    <!-- Formats Screen -->
+    <string name="search_formats_hint">Поиск формата (например, mp4, wav, pdf, json)</string>
+    <string name="filter_all">Все</string>
+    <string name="formats_empty_title">Ничего не найдено</string>
+    <string name="formats_empty_desc">Попробуйте другое расширение или сбросьте фильтр категории</string>
+
+    <!-- Queue Screen -->
+    <string name="queue_empty_title">Очередь пуста</string>
+    <string name="queue_empty_desc">Выберите один или несколько файлов на главном экране или в каталоге форматов</string>
+    <string name="queue_notif_banner_title">Уведомления о завершении</string>
+    <string name="queue_notif_banner_desc">Разрешите уведомления, чтобы узнавать о готовности файлов, когда приложение свёрнуто</string>
+    <string name="queue_target_format">Целевой формат</string>
+    <string name="queue_options_title">Параметры обработки</string>
+
+    <!-- History Screen -->
+    <string name="history_empty_title">История пока пуста</string>
+    <string name="history_empty_desc">Готовые файлы появятся здесь — их можно открыть, сохранить в любую папку или отправить</string>
+    <string name="search_history_hint">Поиск по имени или формату</string>
+    <string name="history_clear_confirm_title">Очистить историю?</string>
+    <string name="history_clear_confirm_desc">Записи и временные копии конвертированных файлов будут удалены из памяти приложения.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_theme">Оформление</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_quality">Качество JPG / WEBP</string>
+    <string name="settings_gif_fps">Частота кадров GIF</string>
+    <string name="settings_pdf_size">Размер страницы PDF</string>
+    <string name="settings_audio_bitrate">Битрейт аудио (AAC/M4A)</string>
+    <string name="settings_notifications">Уведомления о завершении</string>
+    <string name="settings_storage">Локальное хранилище</string>
+    <string name="settings_clear_cache">Очистить кэш</string>
+    <string name="settings_about_title">О приложении</string>
+    <string name="settings_about_desc">ФорматПро работает полностью локально на вашем устройстве. Файлы не отправляются на серверы. Приложение бесплатное и не содержит рекламы.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_art">Фоновая иллюстрация аудио- и видеоконвертера</string>
+    <string name="cd_settings">Открыть настройки</string>
+    <string name="cd_remove_item">Убрать из списка</string>
+    <string name="cd_retry_item">Повторить конвертацию</string>
+</resources>
